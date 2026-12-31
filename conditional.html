@@ -1,0 +1,39 @@
+
+<html>
+<head>
+<title>Conditional Statements</title>
+</head>
+<body>
+<h2>Conditional Statements in JavaScript</h2>
+
+<script>
+        let age = 18;
+        if (age >= 18) {
+            document.write("Eligible for voting<br>");
+        } else {
+            document.write("Not eligible<br>");
+        }
+
+        let marks = 90;
+        if (marks >= 90) {
+            document.write("A grade<br>");
+        } else if (marks >= 70) {
+            document.write("B grade<br>");
+        } else {
+            document.write("C grade<br>");
+        }
+
+        let day = "monday";
+        switch (day) {
+            case "monday":
+                document.write("Start of the week<br>");
+                break;
+            case "wednesday":
+                document.write("Midweek day<br>");
+                break;
+            default:
+                document.write("Regular day<br>");
+        }
+    </script>
+</body>
+</html>
